@@ -1,0 +1,1 @@
+Screenshot each section of the course details page and explain data.
