@@ -1,5 +1,9 @@
 Explain scripts, admin page, and other commands required to edit code.
 
+[Django Documentation](https://docs.djangoproject.com/en/3.1/)
+
+To access the admin page (to view `Course` objects): [Introducing the Django Admin](https://docs.djangoproject.com/en/3.1/intro/tutorial02/#introducing-the-django-admin)
+
 
 ## Modifying `Course` Model
 * If [`Course` fields](https://github.com/patrick-5546/ubc-course-explorer/blob/main/coursetracker/models.py#L5) are modified (added, renamed, deleted), the database will need to be updated: run `python manage.py makemigrations`, then `python manage.py migrate`
