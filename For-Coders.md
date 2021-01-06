@@ -1,0 +1,1 @@
+Explain scripts, admin page, and other commands required to edit code.
