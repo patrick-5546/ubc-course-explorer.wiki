@@ -1,14 +1,11 @@
-Explain scripts, admin page, and other commands required to edit code.
-
-[Django Documentation](https://docs.djangoproject.com/en/3.1/)
-
-To access the admin page (to view `Course` objects): [Introducing the Django Admin](https://docs.djangoproject.com/en/3.1/intro/tutorial02/#introducing-the-django-admin)
-
-To load changes, save changes and refresh tab
-
+## Viewing `Course` Objects stored in the data base
+* The database only stores `Course` objects that have been previously searched. These objects contain all the information displayed on the details page, except for the lists used: for the prerequisite tree, section professors, and course professors sections.
+* To view and manage the `Course` objects currently stored, will need to create a super user account: [Introducing the Django Admin](https://docs.djangoproject.com/en/3.1/intro/tutorial02/#introducing-the-django-admin)
+    * You can sort pages by name and average, as well as view as the information stored for each object
+![image](https://github.com/patrick-5546/ubc-course-explorer/blob/main/Wiki%20Images/Admin_Page.png)
 
 ## Modifying `Course` Model
-* If [`Course` fields](https://github.com/patrick-5546/ubc-course-explorer/blob/main/coursetracker/models.py#L5) are modified (added, renamed, deleted), the database will need to be updated: run `python manage.py makemigrations`, then `python manage.py migrate`
+* If [`Course` fields](https://github.com/patrick-5546/ubc-course-explorer/blob/main/coursetracker/models.py#L3) are modified (added, renamed, deleted), the database will need to be updated: run `python manage.py makemigrations`, then `python manage.py migrate`
     * If the field representations are changed without modifying the fields themselves (eg. changed `professors_info` field from dictionary to list), run `python manage.py updatecourseobjects` to refresh all the fields of all `Course` objects currently stored in the database
 
 ## Scripts
