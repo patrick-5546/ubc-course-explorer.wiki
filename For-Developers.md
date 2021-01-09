@@ -1,3 +1,5 @@
+To contribute to this project, please reach out to pcreighton429@gmail.com.
+
 ## Viewing `Course` Objects stored in the data base
 * The database only stores `Course` objects that have been previously searched. These objects contain all the information displayed on the details page, except for the lists used: for the prerequisite tree, section professors, and course professors sections.
 * To view and manage the `Course` objects currently stored, will need to create a super user account: [Introducing the Django Admin](https://docs.djangoproject.com/en/3.1/intro/tutorial02/#introducing-the-django-admin)
