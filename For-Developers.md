@@ -12,7 +12,7 @@ Settings in the `.vscode` directory will be automatically applied, which selects
 
 ### Command Line
 
-The command run by the **Flake8 Python Linter** workflow (excluding the `.venv` directory) is
+The command run by the **Flake8 Python Linter** workflow (additionally excluding the `.venv` directory) is
 
 ```sh
 flake8 . --count --show-source --statistics --max-line-length=120 --extend-exclude=.venv/
