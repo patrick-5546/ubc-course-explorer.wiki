@@ -4,15 +4,15 @@ To contribute to this project, please reach out to pcreighton429@gmail.com.
 
 ## Linting
 
-To ensure that our Python code stays clean, we are using flake8 to enforce our style guide, which is mostly based off pep8. The only modification we have made is to increase the character line limit to 120
+To ensure that our Python code stays clean, we are using flake8 to enforce our style guide, which is mostly based off pep8. The only modification we have made is to increase the character line limit to 120.
 
 ### VS Code
 
-Settings in the `.vscode` directory will be automatically applied, which selects Flake8 as the linter and sets a vertical ruler of 120 for Python files
+Settings in the `.vscode` directory will be automatically applied, which selects Flake8 as the linter and sets a vertical ruler of 120 for Python files.
 
 ### Command Line
 
-The command run by the **Flake8 Python Linter** workflow (additionally excluding the `.venv` directory) is
+The command run by the **Flake8 Python Linter** workflow (additionally excluding the `.venv` directory) is:
 
 ```sh
 flake8 . --count --show-source --statistics --max-line-length=120 --extend-exclude=.venv/
