@@ -4,7 +4,7 @@ To contribute to this project, please reach out to pcreighton429@gmail.com.
 
 ## Linting
 
-To ensure that our Python code stays clean, we are using flake8 to enforce our style guide, which is mostly based off pep8. The only modification we have made to Flake8 is increasing the character line limit to 120.
+To ensure that our Python code stays clean, we are using Flake8 to enforce our style guide, which is mostly based off pep8. The only modification we have made to Flake8 is increasing the character line limit to 120.
 
 ### VS Code
 
