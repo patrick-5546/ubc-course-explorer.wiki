@@ -41,7 +41,11 @@ flake8 . --count --show-source --statistics --max-line-length=120 --extend-exclu
 
 If the submodule directories are empty, try initializing the submodules
 ```sh
-git submodule update --recursive --remote
+git submodule update --init --recursive
 ```
 
-To fetch the latest changes from the submodules, run the command above without `--remote`
+To fetch the latest changes from the submodules' repositories, use
+```sh
+git submodule update --recursive --remote
+```
+If there has been a new commit to those repositories, update this repository by committing the change
