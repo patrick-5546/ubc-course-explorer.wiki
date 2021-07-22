@@ -36,3 +36,12 @@ flake8 . --count --show-source --statistics --max-line-length=120 --extend-exclu
 
 * If [`Course` fields](https://github.com/patrick-5546/ubc-course-explorer/blob/main/coursetracker/models.py#L3) are modified (added, renamed, deleted), the database will need to be updated: run `python manage.py makemigrations`, then `python manage.py migrate`
     * If the field representations are changed without modifying the fields themselves (eg. changed `professors_info` field from dictionary to list), run `python manage.py updatecourseobjects` to refresh all the fields of all `Course` objects currently stored in the database
+
+## Submodules
+
+If the submodule directories are empty, try initializing the submodules
+```sh
+git submodule update --recursive --remote
+```
+
+To fetch the latest changes from the submodules, run the command above without `--remote`
