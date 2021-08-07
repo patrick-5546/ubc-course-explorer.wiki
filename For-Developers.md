@@ -50,3 +50,5 @@ To fetch the latest changes from the submodules' repositories, use
 git submodule update --recursive --remote
 ```
 If there has been a new commit to those repositories, update this repository by committing the change
+
+For more information about submodules, see their [documentation page](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
