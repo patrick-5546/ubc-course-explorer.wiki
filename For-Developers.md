@@ -37,4 +37,4 @@ git submodule update --recursive --remote
 ```
 If there has been a new commit to those repositories, update this repository by committing the change
 
-For more information about submodules, see their [documentation page](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
+For more information about submodules, see its [documentation page](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
